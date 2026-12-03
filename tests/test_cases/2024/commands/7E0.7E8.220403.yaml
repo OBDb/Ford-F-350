@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220403
+test_cases:
+- expected_values:
+    F350_KS1_RAW: 36
+  response: |-
+    7E804415E0129
+    7E8056204030024
+- expected_values:
+    F350_KS1_RAW: 35
+  response: '7E8056204030023'
+- expected_values:
+    F350_KS1_RAW: 37
+  response: |-
+    7E8056204030025
+    7E804410C0BB2
+- expected_values:
+    F350_KS1_RAW: 37
+  response: |-
+    7E8056204030025
+    7E80462F42F67

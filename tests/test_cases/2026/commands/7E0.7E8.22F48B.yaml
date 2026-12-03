@@ -1,0 +1,22 @@
+command_id: 7E0.7E8.22F48B
+test_cases:
+- expected_values:
+    F350_DPF_REGEN_STAT_F48B: 2944.2
+  response: |-
+    7E8100A62F48B73023D
+    7E82102550321CCCCCC
+- expected_values:
+    F350_DPF_REGEN_STAT_F48B: 2944.2
+  response: |-
+    7E8100A62F48B730259
+    7E821030F0321CCCCCC
+- expected_values:
+    F350_DPF_REGEN_STAT_F48B: 2944.2
+  response: |-
+    7E8100A62F48B7302FF
+    7E82102F10321CCCCCC
+- expected_values:
+    F350_DPF_REGEN_STAT_F48B: 2944.3
+  response: |-
+    7E8100A62F48B7303FF
+    7E82102F10321CCCCCC

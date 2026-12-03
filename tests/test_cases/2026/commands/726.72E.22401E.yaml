@@ -1,0 +1,29 @@
+command_id: 726.72E.22401E
+test_cases:
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 21.6
+  response: 72E0562401E00D8
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 21.8
+  response: 72E0562401E00DA
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 21.9
+  response: 72E0562401E00DB
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.3
+  response: 72E0562401E00DF
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.4
+  response: 72E0562401E00E0
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.5
+  response: 72E0562401E00E1
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.6
+  response: 72E0562401E00E2
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.8
+  response: 72E0562401E00E4
+- expected_values:
+    F350_NORM_CUM_CHG_IGN_ON: 22.9
+  response: 72E0562401E00E5

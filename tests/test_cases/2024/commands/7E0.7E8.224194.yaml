@@ -1,8 +1,13 @@
 command_id: 7E0.7E8.224194
 test_cases:
 - expected_values:
-    F350_DTE: 363.8
-  response: 7E8056241940E36
+    F350_DTE: 179.2
+  response: |-
+    7E804410C145B
+    7E8056241940700
+- expected_values:
+    F350_DTE: 129.7
+  response: '7E8056241940511'
 - expected_values:
     F350_DTE: 486.4
   response: '7E8056241941300'

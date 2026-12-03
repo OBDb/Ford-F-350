@@ -1,0 +1,8 @@
+command_id: 726.72E.224025
+test_cases:
+- expected_values:
+    F350_BAT_QUIESCENT: 23
+  response: 72E0562402507FE
+- expected_values:
+    F350_BAT_QUIESCENT: 27
+  response: '72E056240250806'

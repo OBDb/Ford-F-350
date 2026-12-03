@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    F350_CAT_TEMP: 151.6
+  response: |-
+    7E80562F43C077C
+    7E803410D00
+- expected_values:
+    F350_CAT_TEMP: 223.6
+  response: 7E80562F43C0A4C

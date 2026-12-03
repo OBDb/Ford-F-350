@@ -1,0 +1,36 @@
+command_id: 7E0.7E8.221E1C
+test_cases:
+- expected_values:
+    F350_TOT_7E0: 27.4375
+  response: |-
+    7E803410D00
+    7E805621E1C01B7
+- expected_values:
+    F350_TOT_7E0: 27.75
+  response: 7E805621E1C01BC
+- expected_values:
+    F350_TOT_7E0: 29.75
+  response: 7E805621E1C01DC
+- expected_values:
+    F350_TOT_7E0: 29.875
+  response: |-
+    7E805621E1C01DE
+    7E803410D00
+- expected_values:
+    F350_TOT_7E0: 87.125
+  response: 7E805621E1C0572
+- expected_values:
+    F350_TOT_7E0: 87.125
+  response: |-
+    7E805621E1C0572
+    7E80462F42F5B
+- expected_values:
+    F350_TOT_7E0: 97.375
+  response: |-
+    7E805621E1C0616
+    7E804410C0BCE
+- expected_values:
+    F350_TOT_7E0: 102.75
+  response: |-
+    7E805621E1C066C
+    7E804410C0BAA

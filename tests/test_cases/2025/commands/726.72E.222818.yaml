@@ -4,5 +4,11 @@ test_cases:
     F350_TP_RLI: 0
   response: '72E056228180000'
 - expected_values:
+    F350_TP_RLI: 63.95
+  response: 72E0562281804FF
+- expected_values:
+    F350_TP_RLI: 78
+  response: '72E056228180618'
+- expected_values:
     F350_TP_RLI: null
   response: 72E056228180BB8

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203F5
+test_cases:
+- expected_values:
+    F350_EXH_GAS_T_2: 90
+  response: 7E8046203F512
+- expected_values:
+    F350_EXH_GAS_T_2: 405
+  response: 7E8046203F551

@@ -1,6 +1,13 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
+    F350_RUN_TIME: 27
+  response: |-
+    7E80562F41F001B
+    7E8100F417F070045BF
+    7E821F60024B3CB0004
+    7E8221A52CCCCCCCCCC
+- expected_values:
     F350_RUN_TIME: 37
   response: 7E80562F41F0025
 - expected_values:

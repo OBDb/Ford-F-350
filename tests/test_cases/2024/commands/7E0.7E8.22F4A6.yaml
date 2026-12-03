@@ -1,6 +1,27 @@
 command_id: 7E0.7E8.22F4A6
 test_cases:
 - expected_values:
+    F350_PCM_VEH_ODO: 30505
+  response: |-
+    7E80762F4A60004A79A
+    7E803410D00
+- expected_values:
+    F350_PCM_VEH_ODO: 30505
+  response: |-
+    7E80762F4A60004A79A
+    7E804410C0BD0
+- expected_values:
+    F350_PCM_VEH_ODO: 30848
+  response: |-
+    7E80762F4A60004B500
+    7E804410C1667
+- expected_values:
+    F350_PCM_VEH_ODO: 31727.7
+  response: 7E80762F4A60004D75D
+- expected_values:
+    F350_PCM_VEH_ODO: 33726
+  response: 7E80762F4A60005256C
+- expected_values:
     F350_PCM_VEH_ODO: 49981.1
   response: 7E80762F4A60007A063
 - expected_values:

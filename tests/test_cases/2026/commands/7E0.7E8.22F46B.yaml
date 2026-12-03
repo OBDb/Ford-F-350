@@ -1,0 +1,22 @@
+command_id: 7E0.7E8.22F46B
+test_cases:
+- expected_values:
+    F350_EGR_T_7E0: 1190.3
+  response: |-
+    7E8100862F46B300F19
+    7E8210000CCCCCCCCCC
+- expected_values:
+    F350_EGR_T_7E0: 1192.6
+  response: |-
+    7E8100862F46B302615
+    7E8210000CCCCCCCCCC
+- expected_values:
+    F350_EGR_T_7E0: 1198.4
+  response: |-
+    7E8100862F46B30603F
+    7E8210000CCCCCCCCCC
+- expected_values:
+    F350_EGR_T_7E0: 1203.1
+  response: |-
+    7E8100862F46B308F1D
+    7E8210000CCCCCCCCCC

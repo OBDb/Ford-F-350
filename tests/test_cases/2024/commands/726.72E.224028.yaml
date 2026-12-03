@@ -4,5 +4,5 @@ test_cases:
     F350_12V_SOC: 69
   response: '72E0462402845'
 - expected_values:
-    F350_12V_SOC: 80
-  response: '72E0462402850'
+    F350_12V_SOC: 100
+  response: '72E0462402864'

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    F350_DIST_DTC_CLR: 21
+  response: 7E80562F4310015
+- expected_values:
+    F350_DIST_DTC_CLR: 256
+  response: 7E80562F4310100
+- expected_values:
+    F350_DIST_DTC_CLR: 511
+  response: 7E80562F43101FF
+- expected_values:
+    F350_DIST_DTC_CLR: 7236
+  response: 7E80562F4311C44

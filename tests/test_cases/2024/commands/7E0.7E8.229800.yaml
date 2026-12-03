@@ -10,5 +10,10 @@ test_cases:
     F350_AC_P_SENS_V: 1.00098
   response: '7E8056298000401'
 - expected_values:
-    F350_AC_P_SENS_V: 1.76855
-  response: '7E8056298000713'
+    F350_AC_P_SENS_V: 1.20605
+  response: |-
+    7E80562980004D3
+    7E804410C0EEC
+- expected_values:
+    F350_AC_P_SENS_V: 2.03125
+  response: '7E8056298000820'

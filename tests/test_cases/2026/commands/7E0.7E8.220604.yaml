@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220604
+test_cases:
+- expected_values:
+    F350_PCM_A_C_REFRIG_P: 313
+  response: '7E8056206040139'
+- expected_values:
+    F350_PCM_A_C_REFRIG_P: 512
+  response: '7E8056206040200'
+- expected_values:
+    F350_PCM_A_C_REFRIG_P: 767
+  response: 7E80562060402FF
+- expected_values:
+    F350_PCM_A_C_REFRIG_P: 1803
+  response: 7E805620604070B

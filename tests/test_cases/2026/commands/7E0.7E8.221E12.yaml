@@ -20,8 +20,18 @@ test_cases:
     7E8216C0CAA0B27CCCC
     7E804621E120A
 - expected_values:
+    F350_GEAR: '1'
+  response: 7E804621E1201
+- expected_values:
+    F350_GEAR: '1'
+  response: |-
+    7E804621E1201
+    7E904621E1201
+- expected_values:
     F350_GEAR: '9'
-  response: 7E804621E1209
+  response: |-
+    7E804621E1209
+    7E904621E120A
 - expected_values:
     F350_GEAR: '10'
   response: 7E804621E120A
@@ -72,6 +82,11 @@ test_cases:
 - expected_values:
     F350_GEAR: '10'
   response: |-
+    7E804621E120A
+    7E904621E1208
+- expected_values:
+    F350_GEAR: '10'
+  response: |-
     7E8100B41780F10D00D
     7E8211B0D000A44CCCC
     7E803410581
@@ -99,3 +114,8 @@ test_cases:
     7E803416283
     7E803410D76
     7E804621E120A
+- expected_values:
+    F350_GEAR: '1'
+  response: |-
+    7E904621E1201
+    7E804621E1201

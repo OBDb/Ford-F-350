@@ -4,5 +4,11 @@ test_cases:
     F350_TP_RRI: 0
   response: '72E056228170000'
 - expected_values:
+    F350_TP_RRI: 76.25
+  response: 72E0562281705F5
+- expected_values:
+    F350_TP_RRI: 78.6
+  response: '72E056228170624'
+- expected_values:
     F350_TP_RRI: null
   response: 72E056228170BB8

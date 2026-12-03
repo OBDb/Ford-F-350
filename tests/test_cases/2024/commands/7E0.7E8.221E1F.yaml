@@ -6,3 +6,13 @@ test_cases:
 - expected_values:
     F350_GEAR_ENG: PARK
   response: 7E804621E1F46
+- expected_values:
+    F350_GEAR_ENG: PARK
+  response: |-
+    7E804621E1F46
+    7E803410D00
+- expected_values:
+    F350_GEAR_ENG: PARK
+  response: |-
+    7E804621E1F46
+    7E804415E007F

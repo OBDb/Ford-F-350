@@ -1,5 +1,8 @@
 command_id: 7DF.22F45C
 test_cases:
 - expected_values:
-    F350_EOT_7DF: 23
-  response: 7E80462F45C3F
+    F350_EOT_7DF: -1
+  response: 7E80462F45C27
+- expected_values:
+    F350_EOT_7DF: 99
+  response: 7E80462F45C8B

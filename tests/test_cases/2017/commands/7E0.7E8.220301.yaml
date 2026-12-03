@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220301
+test_cases:
+- expected_values:
+    F350_MAP_V: 0.48145
+  response: 7E80562030101ED
+- expected_values:
+    F350_MAP_V: 1
+  response: '7E8056203010400'
+- expected_values:
+    F350_MAP_V: 1.24902
+  response: 7E80562030104FF
+- expected_values:
+    F350_MAP_V: 2.79102
+  response: 7E8056203010B2A

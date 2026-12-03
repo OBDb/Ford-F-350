@@ -1,0 +1,87 @@
+command_id: 7E0.7E8.22F478
+test_cases:
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E82105CD0508054BCC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E82105E405FF0569CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E821061006240594CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E821068E07030700CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E82106C407100480CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E821071007DF0C8FCC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E8210735081E0CA0CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E821073F07D80822CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F0960
+    7E82109B511850AA5CC
+- expected_values:
+    F350_EGT_B1: 344.9
+  response: |-
+    7E8100C62F4780F09FF
+    7E82109FE0A9B0994CC
+- expected_values:
+    F350_EGT_B1: 345.2
+  response: |-
+    7E8100C62F4780F0C00
+    7E8210A080B060468CC
+- expected_values:
+    F350_EGT_B1: 345.8
+  response: |-
+    7E8100C62F4780F12B3
+    7E8210E0B0FAC0A30CC
+- expected_values:
+    F350_EGT_B1: 345.9
+  response: |-
+    7E8100C62F4780F1323
+    7E82110A219771545CC
+- expected_values:
+    F350_EGT_B1: 346
+  response: |-
+    7E8100C62F4780F1401
+    7E8210D7C0A94098ACC
+- expected_values:
+    F350_EGT_B1: 346
+  response: |-
+    7E8100C62F4780F140A
+    7E8210FF2174616D5CC
+- expected_values:
+    F350_EGT_B1: 346
+  response: |-
+    7E8100C62F4780F1499
+    7E821105C18650BD8CC
+- expected_values:
+    F350_EGT_B1: 346
+  response: |-
+    7E8100C62F4780F14CA
+    7E8211117193E11B0CC

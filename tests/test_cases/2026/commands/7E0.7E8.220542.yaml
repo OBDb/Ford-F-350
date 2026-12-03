@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220542
+test_cases:
+- expected_values:
+    F350_DIST_SINCE_OIL: 4780
+  response: 7E80562054212AC
+- expected_values:
+    F350_DIST_SINCE_OIL: 5375
+  response: 7E80562054214FF
+- expected_values:
+    F350_DIST_SINCE_OIL: 5376
+  response: '7E8056205421500'

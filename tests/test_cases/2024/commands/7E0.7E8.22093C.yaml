@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22093C
+test_cases:
+- expected_values:
+    F350_ETC_ANG_ACT: 5.64844
+  response: |-
+    7E80562093C0B4C
+    7E8024300
+- expected_values:
+    F350_ETC_ANG_ACT: 8.75781
+  response: 7E80562093C1184
+- expected_values:
+    F350_ETC_ANG_ACT: 11.82812
+  response: |-
+    7E80562093C17A8
+    7E80641A60004F28D
+    7E8024300
+    7E8024700
+    7E8024A00
+    7E8054202000000
+    7E803410D00

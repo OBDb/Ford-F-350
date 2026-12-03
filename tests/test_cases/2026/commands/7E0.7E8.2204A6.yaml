@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2204A6
+test_cases:
+- expected_values:
+    F350_CYL_7_FUEL_BALANCE: 0
+  response: 7E8076204A600000000
+- expected_values:
+    F350_CYL_7_FUEL_BALANCE: 0.12799
+  response: 7E8076204A600003FFF
+- expected_values:
+    F350_CYL_7_FUEL_BALANCE: 0.50688
+  response: 7E8076204A60000FD70
+- expected_values:
+    F350_CYL_7_FUEL_BALANCE: -0.26112
+  response: 7E8076204A6FFFF7D70

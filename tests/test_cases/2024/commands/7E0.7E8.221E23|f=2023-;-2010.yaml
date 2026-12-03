@@ -1,0 +1,27 @@
+command_id: 7E0.7E8.221E23|f=2023-;-2010
+test_cases:
+- expected_values:
+    F350_GEAR_SHFT: PARK
+  response: |-
+    7E803410D00
+    7E804621E2364
+- expected_values:
+    F350_GEAR_SHFT: PARK
+  response: 7E804621E2364
+- expected_values:
+    F350_GEAR_SHFT: PARK
+  response: |-
+    7E804621E2364
+    7E803410553
+- expected_values:
+    F350_GEAR_SHFT: PARK
+  response: |-
+    7E804621E2364
+    7E80341055A
+- expected_values:
+    F350_GEAR_SHFT: DRIVE
+  response: |-
+    7E804621E2367
+    7E8100F417F07004BC4
+    7E82114002826600004
+    7E8226A55CCCCCCCCCC

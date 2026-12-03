@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.220324
 test_cases:
 - expected_values:
-    F350_HPFP_V: 0.51808
-  response: 7E805620324006A
+    F350_HPFP_V: 0.5132
+  response: '7E8056203240069'
 - expected_values:
-    F350_HPFP_V: 0.52297
-  response: 7E805620324006B
+    F350_HPFP_V: 1.24633
+  response: 7E80562032400FF
+- expected_values:
+    F350_HPFP_V: 1.25122
+  response: '7E8056203240100'
+- expected_values:
+    F350_HPFP_V: 3.85142
+  response: '7E8056203240314'

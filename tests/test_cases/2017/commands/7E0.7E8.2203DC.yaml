@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    F350_HPFP_DES: 3335.86801
+  response: 7E8056203DC08FC
+- expected_values:
+    F350_HPFP_DES: 3500
+  response: 7E8056203DC0C00
+- expected_values:
+    F350_HPFP_DES: 3500
+  response: 7E8056203DC0EFF
+- expected_values:
+    F350_HPFP_DES: 3500
+  response: 7E8056203DC4E20

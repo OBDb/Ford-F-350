@@ -3,3 +3,11 @@ test_cases:
 - expected_values:
     F350_PCM_CYL_HEAD_T_SENS_2_RAW: 14.96875
   response: 7E8056205FC03BE
+- expected_values:
+    F350_PCM_CYL_HEAD_T_SENS_2_RAW: 15.54688
+  response: 7E8056205FC03E3
+- expected_values:
+    F350_PCM_CYL_HEAD_T_SENS_2_RAW: 15.54688
+  response: |-
+    7E8056205FC03E3
+    7E804410C16E3

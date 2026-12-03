@@ -4,6 +4,11 @@ test_cases:
     F350_VSS_HD: 0
   response: '7E8056215050000'
 - expected_values:
+    F350_VSS_HD: 0
+  response: |-
+    7E8056215050000
+    7E804410C128A
+- expected_values:
     F350_VSS_HD: 75.98438
   response: 7E80562150525FE
 - expected_values:

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     F350_WGDC: 0
   response: '7E8056204620000'
+- expected_values:
+    F350_WGDC: 0.7782
+  response: 7E80562046200FF
+- expected_values:
+    F350_WGDC: 49.54834
+  response: 7E8056204623F6C

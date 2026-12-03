@@ -4,8 +4,8 @@ test_cases:
     F350_LPFP_ACT: 13.4163
   response: 7E80562054800B9
 - expected_values:
-    F350_LPFP_ACT: 13.48882
-  response: 7E80562054800BA
+    F350_LPFP_ACT: 73.82589
+  response: 7E80562054803FA
 - expected_values:
-    F350_LPFP_ACT: 13.56134
-  response: 7E80562054800BB
+    F350_LPFP_ACT: 74.33354
+  response: '7E8056205480401'

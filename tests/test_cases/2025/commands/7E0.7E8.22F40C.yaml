@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     F350_RPM: 0
   response: 7E80562F40C0000
+- expected_values:
+    F350_RPM: 703.5
+  response: 7E80562F40C0AFE
+- expected_values:
+    F350_RPM: 2502
+  response: 7E80562F40C2718

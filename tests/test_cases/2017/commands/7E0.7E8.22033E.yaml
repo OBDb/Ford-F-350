@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    F350_TIP_ABS: 7.87444
+  response: 7E80562033E1BCD
+- expected_values:
+    F350_TIP_ABS: 13.8779
+  response: 7E80562033E30FF
+- expected_values:
+    F350_TIP_ABS: 17.5612
+  response: 7E80562033E3E00
+- expected_values:
+    F350_TIP_ABS: 35.79068
+  response: 7E80562033E7E5C

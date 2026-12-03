@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.220461
+test_cases:
+- expected_values:
+    F350_CHG_AIR_T_2: -40
+  response: '7E8056204610000'
+- expected_values:
+    F350_CHG_AIR_T_2: -40
+  response: |-
+    7E8056204610000
+    7E80462F42F76

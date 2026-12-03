@@ -1,5 +1,23 @@
 command_id: 726.72E.224027
 test_cases:
 - expected_values:
+    F350_12V_AGE: 14136
+  response: 72E05624027024D
+- expected_values:
+    F350_12V_AGE: 14232
+  response: '72E056240270251'
+- expected_values:
+    F350_12V_AGE: 14544
+  response: 72E05624027025E
+- expected_values:
+    F350_12V_AGE: 14688
+  response: '72E056240270264'
+- expected_values:
+    F350_12V_AGE: 14976
+  response: '72E056240270270'
+- expected_values:
+    F350_12V_AGE: 15312
+  response: 72E05624027027E
+- expected_values:
     F350_12V_AGE: 19536
   response: 72E05624027032E

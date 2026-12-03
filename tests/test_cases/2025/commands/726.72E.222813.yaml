@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F350_TP_FL: 64
   response: '72E056228130500'
+- expected_values:
+    F350_TP_FL: 89.7
+  response: '72E056228130702'

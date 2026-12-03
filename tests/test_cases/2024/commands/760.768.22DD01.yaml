@@ -1,8 +1,14 @@
 command_id: 760.768.22DD01
 test_cases:
 - expected_values:
+    F350_ABS_ODO: 30505
+  response: 7680662DD01007729
+- expected_values:
+    F350_ABS_ODO: 31727
+  response: 7680662DD01007BEF
+- expected_values:
+    F350_ABS_ODO: 32802
+  response: 7680662DD01008022
+- expected_values:
     F350_ABS_ODO: 49981
   response: 7680662DD0100C33D
-- expected_values:
-    F350_ABS_ODO: 50038
-  response: 7680662DD0100C376

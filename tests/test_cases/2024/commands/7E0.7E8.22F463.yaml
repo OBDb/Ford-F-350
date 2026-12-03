@@ -1,5 +1,23 @@
 command_id: 7E0.7E8.22F463
 test_cases:
 - expected_values:
+    F350_PCM_ENG_REFERENCE_TRQ: 910
+  response: |-
+    7E803410D00
+    7E80562F463038E
+- expected_values:
+    F350_PCM_ENG_REFERENCE_TRQ: 910
+  response: 7E80562F463038E
+- expected_values:
+    F350_PCM_ENG_REFERENCE_TRQ: 910
+  response: |-
+    7E80562F463038E
+    7E804410C0BCC
+- expected_values:
+    F350_PCM_ENG_REFERENCE_TRQ: 910
+  response: |-
+    7E80562F463038E
+    7E804415E0125
+- expected_values:
     F350_PCM_ENG_REFERENCE_TRQ: 1627
   response: 7E80562F463065B
