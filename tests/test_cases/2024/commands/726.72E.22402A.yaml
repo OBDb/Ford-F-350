@@ -4,5 +4,5 @@ test_cases:
     F350_12V_V: 12.5
   response: 72E0462402A82
 - expected_values:
-    F350_12V_V: 14.65
-  response: 72E0462402AAD
+    F350_12V_V: 14.7
+  response: 72E0462402AAE

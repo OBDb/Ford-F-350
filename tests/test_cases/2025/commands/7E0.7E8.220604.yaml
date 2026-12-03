@@ -1,17 +1,14 @@
 command_id: 7E0.7E8.220604
 test_cases:
 - expected_values:
-    F350_PCM_A_C_REFRIG_P: 585
-  response: '7E8056206040249'
+    F350_PCM_A_C_REFRIG_P: 248
+  response: 7E80562060400F8
 - expected_values:
-    F350_PCM_A_C_REFRIG_P: 589
-  response: 7E805620604024D
+    F350_PCM_A_C_REFRIG_P: 256
+  response: '7E8056206040100'
 - expected_values:
-    F350_PCM_A_C_REFRIG_P: 593
-  response: '7E8056206040251'
+    F350_PCM_A_C_REFRIG_P: 767
+  response: 7E80562060402FF
 - expected_values:
-    F350_PCM_A_C_REFRIG_P: 601
-  response: '7E8056206040259'
-- expected_values:
-    F350_PCM_A_C_REFRIG_P: 609
-  response: '7E8056206040261'
+    F350_PCM_A_C_REFRIG_P: 1539
+  response: '7E8056206040603'

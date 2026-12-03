@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2204AB
+test_cases:
+- expected_values:
+    F350_CYL_2_FUEL_QTY: 0
+  response: 7E8076204AB00000000
+- expected_values:
+    F350_CYL_2_FUEL_QTY: 6.14399
+  response: 7E8076204AB000BFFFF
+- expected_values:
+    F350_CYL_2_FUEL_QTY: -60.14977
+  response: 7E8076204AB008A851E

@@ -4,11 +4,16 @@ test_cases:
     F350_ECT: 22.46875
   response: 7E80562038F059E
 - expected_values:
-    F350_ECT: 24.0625
-  response: 7E80562038F0604
+    F350_ECT: 44.04688
+  response: 7E80562038F0B03
 - expected_values:
     F350_ECT: 87.96875
   response: 7E80562038F15FE
 - expected_values:
     F350_ECT: 88.35938
   response: 7E80562038F1617
+- expected_values:
+    F350_ECT: 89.53125
+  response: |-
+    7E80562038F1662
+    7E803410581

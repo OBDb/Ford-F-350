@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     F350_PCM_ENG_OIL_LIFE_REM: 38
   response: 7E80462054B26
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 48
+  response: 7E80462054B30
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 52
+  response: 7E80462054B34
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 56
+  response: 7E80462054B38
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 69
+  response: 7E80462054B45
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 71
+  response: 7E80462054B47

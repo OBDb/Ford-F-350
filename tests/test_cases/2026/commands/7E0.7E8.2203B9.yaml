@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2203B9
+test_cases:
+- expected_values:
+    F350_FAN_SPD_DES: 0
+  response: 7E8056203B90000
+- expected_values:
+    F350_FAN_SPD_DES: 0.74464
+  response: 7E8056203B900F4
+- expected_values:
+    F350_FAN_SPD_DES: 41.87076
+  response: 7E8056203B93598

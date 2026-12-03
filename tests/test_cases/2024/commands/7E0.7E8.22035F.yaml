@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22035F
+test_cases:
+- expected_values:
+    F350_RO2_V: 1
+  response: |-
+    7E8024700
+    7E80562035F0673
+- expected_values:
+    F350_RO2_V: 1
+  response: |-
+    7E803410D00
+    7E80562035F0679
+- expected_values:
+    F350_RO2_V: 1
+  response: |-
+    7E80562035F0673
+    7E804410C0EED

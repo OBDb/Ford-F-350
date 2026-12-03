@@ -3,3 +3,22 @@ test_cases:
 - expected_values:
     F350_IAT_SENS_V: 0
   response: '7E8056212790000'
+- expected_values:
+    F350_IAT_SENS_V: 0.95797
+  response: 7E80562127900C4
+- expected_values:
+    F350_IAT_SENS_V: 0.9824
+  response: 7E80562127900C9
+- expected_values:
+    F350_IAT_SENS_V: 0.98729
+  response: |-
+    7E80562127900CA
+    7E804410C0B9B
+- expected_values:
+    F350_IAT_SENS_V: 1.10948
+  response: |-
+    7E80562127900E3
+    7E804410C0BCB
+- expected_values:
+    F350_IAT_SENS_V: 1.21212
+  response: 7E80562127900F8

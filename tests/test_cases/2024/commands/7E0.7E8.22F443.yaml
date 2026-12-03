@@ -1,6 +1,11 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
+    F350_ENG_LOAD_ACT: 15.29412
+  response: |-
+    7E804415E003C
+    7E80562F4430027
+- expected_values:
     F350_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
 - expected_values:

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22054D
+test_cases:
+- expected_values:
+    F350_LPFP_SENS_V: 0.46582
+  response: 7E80562054D01DD
+- expected_values:
+    F350_LPFP_SENS_V: 0.49902
+  response: 7E80562054D01FF
+- expected_values:
+    F350_LPFP_SENS_V: 0.50195
+  response: 7E80562054D0202
+- expected_values:
+    F350_LPFP_SENS_V: 2.00391
+  response: 7E80562054D0804

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220388
+test_cases:
+- expected_values:
+    F350_PCM_MISF_ACCEL_CYL2_NORM: 0
+  response: |-
+    7E80462038800
+    7E804410C0B85
+- expected_values:
+    F350_PCM_MISF_ACCEL_CYL2_NORM: 0.23438
+  response: |-
+    7E8046203880F
+    7E8100F417F070048B3
+    7E82165002648AB0004
+    7E8224A69CCCCCCCCCC
+- expected_values:
+    F350_PCM_MISF_ACCEL_CYL2_NORM: 0.42188
+  response: 7E8046203881B

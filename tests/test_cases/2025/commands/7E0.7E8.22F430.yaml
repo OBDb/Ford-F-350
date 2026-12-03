@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     F350_WARMUP_CLR: 20
   response: 7E80462F43014
+- expected_values:
+    F350_WARMUP_CLR: 194
+  response: 7E80462F430C2

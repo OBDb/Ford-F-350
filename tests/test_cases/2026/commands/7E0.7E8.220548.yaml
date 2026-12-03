@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220548
+test_cases:
+- expected_values:
+    F350_LPFP_ACT: 13.56134
+  response: 7E80562054800BB
+- expected_values:
+    F350_LPFP_ACT: 18.49273
+  response: 7E80562054800FF
+- expected_values:
+    F350_LPFP_ACT: 18.56525
+  response: '7E8056205480100'
+- expected_values:
+    F350_LPFP_ACT: 74.40606
+  response: '7E8056205480402'

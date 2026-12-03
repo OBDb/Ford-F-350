@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    F350_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    F350_RPM: 575.5
+  response: 7E80562F40C08FE
+- expected_values:
+    F350_RPM: 2736.5
+  response: 7E80562F40C2AC2

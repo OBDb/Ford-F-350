@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     F350_VSS: 0
   response: 7E80462F40D00
+- expected_values:
+    F350_VSS: 128
+  response: 7E80462F40D80

@@ -1,0 +1,28 @@
+command_id: 7E0.7E8.22030F
+test_cases:
+- expected_values:
+    F350_CL: 0.90469
+  response: |-
+    7E80562030F73CD
+    7E80641A600050154
+- expected_values:
+    F350_CL: 0.99918
+  response: |-
+    7E80562030F7FE5
+    7E803410D00
+- expected_values:
+    F350_CL: 1.01379
+  response: 7E80562030F81C4
+- expected_values:
+    F350_CL: 1.01575
+  response: |-
+    7E80562030F8204
+    7E804410C16F5
+- expected_values:
+    F350_CL: 1.0231
+  response: |-
+    7E80562030F82F5
+    7E804410C0EFB
+- expected_values:
+    F350_CL: 1.03635
+  response: 7E80562030F84A7

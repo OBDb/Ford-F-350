@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.2203E8
+test_cases:
+- expected_values:
+    F350_OAR: 0.40845
+  response: |-
+    7E8024A00
+    7E8056203E81A24
+- expected_values:
+    F350_OAR: 0.40845
+  response: 7E8056203E81A24

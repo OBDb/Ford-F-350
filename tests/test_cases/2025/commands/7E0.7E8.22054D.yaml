@@ -4,8 +4,11 @@ test_cases:
     F350_LPFP_SENS_V: 0.46387
   response: 7E80562054D01DB
 - expected_values:
-    F350_LPFP_SENS_V: 0.46777
-  response: 7E80562054D01DF
+    F350_LPFP_SENS_V: 0.49902
+  response: 7E80562054D01FF
 - expected_values:
-    F350_LPFP_SENS_V: 0.47168
-  response: 7E80562054D01E3
+    F350_LPFP_SENS_V: 0.50195
+  response: 7E80562054D0202
+- expected_values:
+    F350_LPFP_SENS_V: 2.00781
+  response: 7E80562054D0808

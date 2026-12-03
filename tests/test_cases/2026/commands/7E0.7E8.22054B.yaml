@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22054B
+test_cases:
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 48
+  response: 7E80462054B30
+- expected_values:
+    F350_PCM_ENG_OIL_LIFE_REM: 100
+  response: 7E80462054B64

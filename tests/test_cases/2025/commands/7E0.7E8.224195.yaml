@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.224195
 test_cases:
 - expected_values:
-    F350_DTE_DISP: 882.6
-  response: 7E805624195227A
+    F350_DTE_DISP: 230.4
+  response: '7E8056241950900'
+- expected_values:
+    F350_DTE_DISP: 358.3
+  response: 7E8056241950DFF
+- expected_values:
+    F350_DTE_DISP: 1049.9
+  response: '7E8056241952903'

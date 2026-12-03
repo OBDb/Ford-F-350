@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22038E
+test_cases:
+- expected_values:
+    F350_EVAP_RAW: 2297
+  response: 7E80562038E08F9
+- expected_values:
+    F350_EVAP_RAW: 2662
+  response: 7E80562038E0A66
+- expected_values:
+    F350_EVAP_RAW: 2672
+  response: 7E80562038E0A70

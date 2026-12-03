@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.221E19
+test_cases:
+- expected_values:
+    F350_PCM_CMD_TRANS_GEAR_RATIO: 4.6153
+  response: 7E805621E1949D8
+- expected_values:
+    F350_PCM_CMD_TRANS_GEAR_RATIO: 4.6153
+  response: |-
+    7E805621E1949D8
+    7E804410C1719

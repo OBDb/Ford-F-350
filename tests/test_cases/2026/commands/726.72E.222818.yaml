@@ -1,5 +1,17 @@
 command_id: 726.72E.222818
 test_cases:
 - expected_values:
+    F350_TP_RLI: 71.55
+  response: '72E056228180597'
+- expected_values:
+    F350_TP_RLI: 76.65
+  response: 72E0562281805FD
+- expected_values:
+    F350_TP_RLI: 76.8
+  response: '72E056228180600'
+- expected_values:
+    F350_TP_RLI: 89.7
+  response: '72E056228180702'
+- expected_values:
     F350_TP_RLI: null
   response: 72E056228180BB8

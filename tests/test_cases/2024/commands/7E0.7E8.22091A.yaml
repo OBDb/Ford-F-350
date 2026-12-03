@@ -1,0 +1,16 @@
+command_id: 7E0.7E8.22091A
+test_cases:
+- expected_values:
+    F350_ETC_ANG_DES: 5.67773
+  response: |-
+    7E8054202000000
+    7E80562091A0B5B
+- expected_values:
+    F350_ETC_ANG_DES: 3.71289
+  response: 7E80562091A076D
+- expected_values:
+    F350_ETC_ANG_DES: 6.60352
+  response: 7E80562091A0D35
+- expected_values:
+    F350_ETC_ANG_DES: 7.90625
+  response: 7E80562091A0FD0

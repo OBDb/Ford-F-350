@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22DD01
 test_cases:
 - expected_values:
+    F350_ODO_7E0: 137
+  response: 7E80662DD01000089
+- expected_values:
+    F350_ODO_7E0: 9471
+  response: 7E80662DD010024FF
+- expected_values:
+    F350_ODO_7E0: 9472
+  response: 7E80662DD01002500
+- expected_values:
     F350_ODO_7E0: 27404
   response: 7E80662DD01006B0C

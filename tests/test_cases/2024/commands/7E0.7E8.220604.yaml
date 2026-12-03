@@ -10,5 +10,10 @@ test_cases:
     F350_PCM_A_C_REFRIG_P: 767
   response: 7E80562060402FF
 - expected_values:
+    F350_PCM_A_C_REFRIG_P: 877
+  response: |-
+    7E805620604036D
+    7E80641010007E500
+- expected_values:
     F350_PCM_A_C_REFRIG_P: 1080
   response: '7E8056206040438'

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22035A
+test_cases:
+- expected_values:
+    F350_BARO_V: 3.64614
+  response: 7E80562035A02EA
+- expected_values:
+    F350_BARO_V: 3.72434
+  response: 7E80562035A02FA
+- expected_values:
+    F350_BARO_V: 3.82209
+  response: 7E80562035A030E

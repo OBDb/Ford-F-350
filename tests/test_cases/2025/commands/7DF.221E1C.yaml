@@ -1,11 +1,14 @@
 command_id: 7DF.221E1C
 test_cases:
 - expected_values:
-    F350_TOT: 9.375
-  response: 7E905621E1C0096
+    F350_TOT: 0.5
+  response: 7E905621E1C0008
 - expected_values:
-    F350_TOT: 63.875
-  response: 7E905621E1C03FE
+    F350_TOT: 16
+  response: 7E905621E1C0100
 - expected_values:
-    F350_TOT: 96.125
-  response: 7E905621E1C0602
+    F350_TOT: 31.9375
+  response: 7E905621E1C01FF
+- expected_values:
+    F350_TOT: 96
+  response: 7E905621E1C0600

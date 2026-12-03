@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220487
+test_cases:
+- expected_values:
+    F350_DEF_LEVEL: 10.75
+  response: 7E8056204872B1D
+- expected_values:
+    F350_DEF_LEVEL: 13
+  response: 7E80562048734FF
+- expected_values:
+    F350_DEF_LEVEL: 15.25
+  response: 7E8056204873D00
+- expected_values:
+    F350_DEF_LEVEL: 63.75
+  response: 7E805620487FFFE

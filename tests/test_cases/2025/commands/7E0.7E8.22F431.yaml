@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     F350_DIST_DTC_CLR: 1291
   response: 7E80562F431050B
+- expected_values:
+    F350_DIST_DTC_CLR: 4607
+  response: 7E80562F43111FF
+- expected_values:
+    F350_DIST_DTC_CLR: 4608
+  response: 7E80562F4311200
+- expected_values:
+    F350_DIST_DTC_CLR: 8449
+  response: 7E80562F4312101

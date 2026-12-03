@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    F350_LPFP_DUTY: 25.16785
+  response: '7E8056203072037'
+- expected_values:
+    F350_LPFP_DUTY: 25.7782
+  response: 7E80562030720FF
+- expected_values:
+    F350_LPFP_DUTY: 28.90625
+  response: '7E8056203072500'
+- expected_values:
+    F350_LPFP_DUTY: 74.99695
+  response: 7E8056203075FFF

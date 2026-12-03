@@ -1,8 +1,46 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
+    F350_FLI: 35.68627
+  response: |-
+    7E803410D00
+    7E80462F42F5B
+- expected_values:
     F350_FLI: 3.13725
   response: 7E80462F42F08
+- expected_values:
+    F350_FLI: 19.60784
+  response: 7E80462F42F32
+- expected_values:
+    F350_FLI: 35.68627
+  response: |-
+    7E80462F42F5B
+    7E80341054E
+- expected_values:
+    F350_FLI: 40.78431
+  response: |-
+    7E80462F42F68
+    7E803410D00
+- expected_values:
+    F350_FLI: 40.78431
+  response: |-
+    7E80462F42F68
+    7E804410C0F69
+- expected_values:
+    F350_FLI: 40.78431
+  response: |-
+    7E80462F42F68
+    7E804410C16FD
+- expected_values:
+    F350_FLI: 41.96078
+  response: |-
+    7E80462F42F6B
+    7E803410D00
+- expected_values:
+    F350_FLI: 46.66667
+  response: |-
+    7E80462F42F77
+    7E804415E012C
 - expected_values:
     F350_FLI: 100
   response: 7E80462F42FFF

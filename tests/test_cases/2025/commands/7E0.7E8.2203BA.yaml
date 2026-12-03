@@ -1,26 +1,14 @@
 command_id: 7E0.7E8.2203BA
 test_cases:
 - expected_values:
-    F350_AAT_V: 2.94721
-  response: 7E8056203BA025B
+    F350_AAT_V: 2.03324
+  response: 7E8056203BA01A0
 - expected_values:
-    F350_AAT_V: 2.9521
-  response: 7E8056203BA025C
+    F350_AAT_V: 2.49756
+  response: 7E8056203BA01FF
 - expected_values:
-    F350_AAT_V: 2.96188
-  response: 7E8056203BA025E
+    F350_AAT_V: 2.50244
+  response: 7E8056203BA0200
 - expected_values:
-    F350_AAT_V: 2.96676
-  response: 7E8056203BA025F
-- expected_values:
-    F350_AAT_V: 2.97165
-  response: 7E8056203BA0260
-- expected_values:
-    F350_AAT_V: 2.98143
-  response: 7E8056203BA0262
-- expected_values:
-    F350_AAT_V: 2.98631
-  response: 7E8056203BA0263
-- expected_values:
-    F350_AAT_V: 2.9912
-  response: 7E8056203BA0264
+    F350_AAT_V: 3.75367
+  response: 7E8056203BA0300

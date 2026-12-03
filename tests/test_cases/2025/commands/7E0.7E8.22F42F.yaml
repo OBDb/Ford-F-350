@@ -4,5 +4,8 @@ test_cases:
     F350_FLI: 6.66667
   response: 7E80462F42F11
 - expected_values:
+    F350_FLI: 13.33333
+  response: 7E80462F42F22
+- expected_values:
     F350_FLI: 100
   response: 7E80462F42FFF

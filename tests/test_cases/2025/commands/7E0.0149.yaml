@@ -1,8 +1,8 @@
 command_id: 7E0.0149
 test_cases:
 - expected_values:
-    APP_D: 16.47059
-  response: 7E80341492A
+    APP_D: 15.29412
+  response: '7E803414927'
 - expected_values:
     APP_D: 52.54902
   response: '7E803414986'

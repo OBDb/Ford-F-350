@@ -14,6 +14,18 @@ test_cases:
     7E803410D53
     7E804621E120A
 - expected_values:
+    F350_TOT: 10.1875
+  response: 7E905621E1C00A3
+- expected_values:
+    F350_TOT: 15.9375
+  response: 7E905621E1C00FF
+- expected_values:
+    F350_TOT: 32
+  response: 7E905621E1C0200
+- expected_values:
+    F350_TOT: 96
+  response: 7E905621E1C0600
+- expected_values:
     F350_TOT: 97.0625
   response: |-
     7E905621E1C0611
@@ -30,9 +42,6 @@ test_cases:
     7E803410D6F
     7E80741730141F00000
     7E804621E120A
-- expected_values:
-    F350_TOT: 97.1875
-  response: 7E905621E1C0613
 - expected_values:
     F350_TOT: 97.9375
   response: |-
@@ -67,6 +76,3 @@ test_cases:
   response: |-
     7E905621E1C0633
     7E804410C1856
-- expected_values:
-    F350_TOT: 100.1875
-  response: 7E905621E1C0643

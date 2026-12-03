@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.22DD01
+test_cases:
+- expected_values:
+    F350_TRANS_ODO: 12228
+  response: 7E90662DD01002FC4
+- expected_values:
+    F350_TRANS_ODO: 12781
+  response: 7E90662DD010031ED
+- expected_values:
+    F350_TRANS_ODO: 12821
+  response: 7E90662DD01003215

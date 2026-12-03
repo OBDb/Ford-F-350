@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2203BB
+test_cases:
+- expected_values:
+    F350_VCT_EXH_DES: 0
+  response: 7E8056203BB0000
+- expected_values:
+    F350_VCT_EXH_DES: 0
+  response: |-
+    7E8056203BB0000
+    7E804410C0BC3
+- expected_values:
+    F350_VCT_EXH_DES: 0
+  response: |-
+    7E8056203BB0000
+    7E804410C0BFF
+- expected_values:
+    F350_VCT_EXH_DES: 0
+  response: |-
+    7E8056203BB0000
+    7E80641A60004B500

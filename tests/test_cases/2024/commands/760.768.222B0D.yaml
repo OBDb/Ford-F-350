@@ -4,5 +4,5 @@ test_cases:
     F350_BRK_FL_P: 0
   response: 76805622B0D0000
 - expected_values:
-    F350_BRK_FL_P: 53
-  response: 76805622B0D0035
+    F350_BRK_FL_P: 56
+  response: 76805622B0D0038

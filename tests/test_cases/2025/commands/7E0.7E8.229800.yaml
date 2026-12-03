@@ -1,17 +1,14 @@
 command_id: 7E0.7E8.229800
 test_cases:
 - expected_values:
-    F350_AC_P_SENS_V: 1.10352
-  response: 7E805629800046A
+    F350_AC_P_SENS_V: 0.69824
+  response: 7E80562980002CB
 - expected_values:
-    F350_AC_P_SENS_V: 1.1084
-  response: 7E805629800046F
+    F350_AC_P_SENS_V: 1.5
+  response: '7E8056298000600'
 - expected_values:
-    F350_AC_P_SENS_V: 1.11328
-  response: '7E8056298000474'
+    F350_AC_P_SENS_V: 1.74902
+  response: 7E80562980006FF
 - expected_values:
-    F350_AC_P_SENS_V: 1.12305
-  response: 7E805629800047E
-- expected_values:
-    F350_AC_P_SENS_V: 1.1377
-  response: 7E805629800048D
+    F350_AC_P_SENS_V: 2.25195
+  response: '7E8056298000902'
