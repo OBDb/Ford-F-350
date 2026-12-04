@@ -7,5 +7,5 @@ test_cases:
     F350_ABS_ODO: 511
   response: 7680662DD010001FF
 - expected_values:
-    F350_ABS_ODO: 12821
-  response: 7680662DD01003215
+    F350_ABS_ODO: 13126
+  response: 7680662DD01003346

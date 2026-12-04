@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F350_DIST_SINCE_OIL: 5376
   response: '7E8056205421500'
+- expected_values:
+    F350_DIST_SINCE_OIL: 5678
+  response: 7E805620542162E

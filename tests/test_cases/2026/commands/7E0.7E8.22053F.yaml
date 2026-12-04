@@ -4,29 +4,11 @@ test_cases:
     F350_TIME_SINCE_OIL: 68.98604
   response: 7E80562053F11A9
 - expected_values:
-    F350_TIME_SINCE_OIL: 71.99207
-  response: 7E80562053F126E
-- expected_values:
-    F350_TIME_SINCE_OIL: 72.99916
-  response: 7E80562053F12B0
-- expected_values:
-    F350_TIME_SINCE_OIL: 76.99702
-  response: 7E80562053F13B6
-- expected_values:
     F350_TIME_SINCE_OIL: 77.98886
   response: 7E80562053F13F7
 - expected_values:
     F350_TIME_SINCE_OIL: 78.99596
   response: 7E80562053F1439
 - expected_values:
-    F350_TIME_SINCE_OIL: 79.98779
-  response: 7E80562053F147A
-- expected_values:
-    F350_TIME_SINCE_OIL: 80.99489
-  response: 7E80562053F14BC
-- expected_values:
-    F350_TIME_SINCE_OIL: 82.99382
-  response: 7E80562053F153F
-- expected_values:
-    F350_TIME_SINCE_OIL: 83.98566
-  response: 7E80562053F1580
+    F350_TIME_SINCE_OIL: 86.99168
+  response: 7E80562053F1645

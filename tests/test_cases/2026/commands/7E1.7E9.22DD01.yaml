@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F350_TRANS_ODO: 12821
   response: 7E90662DD01003215
+- expected_values:
+    F350_TRANS_ODO: 13126
+  response: 7E90662DD01003346
