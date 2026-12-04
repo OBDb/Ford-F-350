@@ -10,5 +10,5 @@ test_cases:
     F350_ODO_7E0: 512
   response: 7E80662DD01000200
 - expected_values:
-    F350_ODO_7E0: 12821
-  response: 7E80662DD01003215
+    F350_ODO_7E0: 13126
+  response: 7E80662DD01003346
