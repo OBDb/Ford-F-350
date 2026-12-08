@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    F350_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    F350_ACT_OUTPUT_SHFT_SPD: 1727.5
+  response: 7E805621E1B1AFE
+- expected_values:
+    F350_ACT_OUTPUT_SHFT_SPD: 3098
+  response: 7E805621E1B3068
