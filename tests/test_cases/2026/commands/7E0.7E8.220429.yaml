@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    F350_FUEL_T_7E0: 5.96875
+  response: 7E805620429017E
+- expected_values:
+    F350_FUEL_T_7E0: 7.96875
+  response: 7E80562042901FE
+- expected_values:
+    F350_FUEL_T_7E0: 12.0625
+  response: '7E8056204290304'
+- expected_values:
+    F350_FUEL_T_7E0: 24.17188
+  response: 7E805620429060B
