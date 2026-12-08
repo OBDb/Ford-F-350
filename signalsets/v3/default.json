@@ -202,6 +202,10 @@
   "signals": [
     {"id": "F350_ABS_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, brake module", "suggestedMetric": "odometer"}
   ]},
+{ "hdr": "760", "rax": "768", "dbg": true, "cmd": {"22": "F40D"}, "freq": 2,
+  "signals": [
+    {"id": "F350_VSS_760", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+  ]},
 { "hdr": "764", "cmd": {"22": "A224"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "F350_CC_TGT_VSS", "path": "Cruise control", "fmt": { "len": 16, "max": 736, "min": -736, "mul": 3.6, "div": 10, "sign": true, "unit": "kilometersPerHour" }, "name": "Target vehicle speed", "description": "The speed of the vehicle ahead of you."}
@@ -402,6 +406,10 @@
   "signals": [
     {"id": "F350_CL_LC", "path": "Engine", "fmt": { "len": 16, "max": 3.9, "min": -4, "div": 8192, "sign": true, "unit": "scalar" }, "name": "Lambda correction"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03C0"}, "freq": 1,
+  "signals": [
+    {"id": "F350_MIS_MON_STAT", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Misfire monitor status"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03C3"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
     {"id": "F350_FUEL_RAIL_P_CTRL", "path": "Fuel", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "Fuel rail pressure control"}
@@ -458,6 +466,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0427"}, "freq": 1,
   "signals": [
     {"id": "F350_BPV_OPEN", "path": "Engine", "fmt": { "len": 8, "max": 1, "div": 255, "unit": "scalar" }, "name": "Bypass valve"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0429"}, "freq": 5,
+  "signals": [
+    {"id": "F350_FUEL_T_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Fuel temperature a"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042C"}, "freq": 1,
   "signals": [
@@ -575,9 +587,21 @@
   "signals": [
     {"id": "F350_PCM_ENG_OIL_LIFE_REM", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Oil life remaining"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "054C"}, "freq": 1,
+  "signals": [
+    {"id": "F350_DILUTION_OIL_FUEL", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Dilution of oil with fuel"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "054D"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
     {"id": "F350_LPFP_SENS_V", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 1024, "sign": true, "unit": "volts" }, "name": "Fuel pressure sensor voltage, low"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "055D"}, "freq": 5,
+  "signals": [
+    {"id": "F350_EGR_COOLER_OUTLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1022, "min": -1022, "mul": 39, "div": 1250, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler outlet temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0569"}, "freq": 5,
+  "signals": [
+    {"id": "F350_EGR_COOLER_INLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1022, "min": -1022, "mul": 39, "div": 1250, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler inlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0579"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
@@ -642,6 +666,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "070D"}, "freq": 5,
   "signals": [
     {"id": "F350_TRANSFER_CASE_FLUID_T", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transfer case fluid temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0914"}, "freq": 1,
+  "signals": [
+    {"id": "F350_APP1_V", "path": "Control", "fmt": { "len": 16, "max": 5, "div": 1024, "unit": "volts" }, "name": "Accelerator pedal position sensor 1 voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "091A"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -967,6 +995,10 @@
   "signals": [
     {"id": "F350_PCM_CMD_TRANS_MAIN_LINE_P", "path": "Transmission", "fmt": { "len": 16, "max": 65534, "min": -65536, "mul": 2, "sign": true, "unit": "kilopascal" }, "name": "Transmission pressure, commanded"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1E1B"}, "freq": 0.25,
+  "signals": [
+    {"id": "F350_ACT_OUTPUT_SHFT_SPD", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Actual output shaft speed"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E1C"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
   "signals": [
     {"id": "F350_TOT_7E0", "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -500, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
@@ -1025,9 +1057,17 @@
   "signals": [
     {"id": "F350_ODO_7E0", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DD05"}, "freq": 10,
+  "signals": [
+    {"id": "F350_EXT_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Exterior ambient temperature"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F404"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
     {"id": "F350_ENG_LOAD_PCT", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load", "suggestedMetric": "engineLoad"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F405"}, "freq": 5,
+  "signals": [
+    {"id": "F350_CYL_HEAD_T_7E0_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F406"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -1085,6 +1125,10 @@
   "signals": [
     {"id": "F350_CAT_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F442"}, "freq": 5,
+  "signals": [
+    {"id": "F350_BAT_V_7E0", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F443"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
     {"id": "F350_ENG_LOAD_ACT", "path": "Engine", "fmt": { "len": 16, "max": 25700, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load, actual"}
@@ -1136,6 +1180,14 @@
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1674"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "F350_ATF_T_VAR_2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, variant 2"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "180F"}, "freq": 1,
+  "signals": [
+    {"id": "F350_TRANS_FLUID_FLUID", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission fluid fluid quality"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1E1F"}, "freq": 0.25,
+  "signals": [
+    {"id": "F350_GEAR_7E1", "path": "Transmission", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Gear"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1E3F"}, "freq": 5,
   "signals": [
