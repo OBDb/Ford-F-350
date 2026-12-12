@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    F350_APP1_V: 0.81543
+  response: '7E8056209140343'
+- expected_values:
+    F350_APP1_V: 1.01562
+  response: '7E8056209140410'
+- expected_values:
+    F350_APP1_V: 1.54395
+  response: 7E805620914062D
+- expected_values:
+    F350_APP1_V: 1.74902
+  response: 7E80562091406FF

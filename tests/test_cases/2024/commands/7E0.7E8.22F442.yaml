@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    F350_BAT_V_7E0: 12.84
+  response: 7E80562F4423228
+- expected_values:
+    F350_BAT_V_7E0: 15
+  response: 7E80562F4423A98
+- expected_values:
+    F350_BAT_V_7E0: 15.02
+  response: 7E80562F4423AAC
+- expected_values:
+    F350_BAT_V_7E0: 15.04
+  response: 7E80562F4423AC0
+- expected_values:
+    F350_BAT_V_7E0: 15.06
+  response: 7E80562F4423AD4
+- expected_values:
+    F350_BAT_V_7E0: 15.08
+  response: 7E80562F4423AE8
+- expected_values:
+    F350_BAT_V_7E0: 15.1
+  response: 7E80562F4423AFC
+- expected_values:
+    F350_BAT_V_7E0: 15.12
+  response: 7E80562F4423B10
+- expected_values:
+    F350_BAT_V_7E0: 15.14
+  response: 7E80562F4423B24
