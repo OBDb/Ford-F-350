@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22055D
+test_cases:
+- expected_values:
+    F350_EGR_COOLER_OUTLET_T: 90.324
+  response: 7E80562055D0B4F
+- expected_values:
+    F350_EGR_COOLER_OUTLET_T: 92.9136
+  response: 7E80562055D0BA2
+- expected_values:
+    F350_EGR_COOLER_OUTLET_T: 94.8168
+  response: 7E80562055D0BDF
+- expected_values:
+    F350_EGR_COOLER_OUTLET_T: 99.996
+  response: 7E80562055D0C85
+- expected_values:
+    F350_EGR_COOLER_OUTLET_T: 107.5776
+  response: 7E80562055D0D78

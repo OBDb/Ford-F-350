@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    F350_BAT_V_7E0: 12.58
+  response: 7E80562F4423124
+- expected_values:
+    F350_BAT_V_7E0: 12.72
+  response: 7E80562F44231B0
+- expected_values:
+    F350_BAT_V_7E0: 13.02
+  response: 7E80562F44232DC
