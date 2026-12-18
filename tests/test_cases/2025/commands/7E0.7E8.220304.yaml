@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     F350_CMD_GEN_V: 10.5935
   response: 7E80562030454CC
+- expected_values:
+    F350_CMD_GEN_V: 14.65122
+  response: '7E8056203047547'
+- expected_values:
+    F350_CMD_GEN_V: 14.67123
+  response: '7E8056203047570'
+- expected_values:
+    F350_CMD_GEN_V: 15.0509
+  response: 7E805620304787A
