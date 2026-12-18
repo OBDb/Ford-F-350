@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     F350_BAT_V_7E0: 13.02
   response: 7E80562F44232DC
+- expected_values:
+    F350_BAT_V_7E0: 14.64
+  response: 7E80562F4423930
+- expected_values:
+    F350_BAT_V_7E0: 14.68
+  response: 7E80562F4423958
+- expected_values:
+    F350_BAT_V_7E0: 14.76
+  response: 7E80562F44239A8
