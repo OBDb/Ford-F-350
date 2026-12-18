@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    F350_CYL_HEAD_T_7E0_2: 83
+  response: 7E80462F4057B
+- expected_values:
+    F350_CYL_HEAD_T_7E0_2: 84
+  response: 7E80462F4057C
+- expected_values:
+    F350_CYL_HEAD_T_7E0_2: 85
+  response: 7E80462F4057D
