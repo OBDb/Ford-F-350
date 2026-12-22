@@ -7,5 +7,5 @@ test_cases:
     F350_12V_AGE: 12480
   response: '72E056240270208'
 - expected_values:
-    F350_12V_AGE: 16824
-  response: 72E0562402702BD
+    F350_12V_AGE: 16896
+  response: 72E0562402702C0
