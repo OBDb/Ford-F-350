@@ -4,8 +4,8 @@ test_cases:
     F350_DTE_DISP: 230.4
   response: '7E8056241950900'
 - expected_values:
-    F350_DTE_DISP: 358.3
-  response: 7E8056241950DFF
+    F350_DTE_DISP: 255.9
+  response: 7E80562419509FF
 - expected_values:
     F350_DTE_DISP: 1049.9
   response: '7E8056241952903'
