@@ -10,5 +10,5 @@ test_cases:
     F350_TOT: 79.9375
   response: 7E905621E1C04FF
 - expected_values:
-    F350_TOT: 80.75
-  response: 7E905621E1C050C
+    F350_TOT: 80.5625
+  response: 7E905621E1C0509
