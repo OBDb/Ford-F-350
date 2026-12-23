@@ -4,5 +4,5 @@ test_cases:
     F350_ENG_LOAD_PCT: 0
   response: 7E80462F40400
 - expected_values:
-    F350_ENG_LOAD_PCT: 69.41176
-  response: 7E80462F404B1
+    F350_ENG_LOAD_PCT: 73.33333
+  response: 7E80462F404BB
