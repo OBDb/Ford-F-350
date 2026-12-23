@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     F350_TP_RLO: 76.8
   response: '72E056228160600'
+- expected_values:
+    F350_TP_RLO: null
+  response: 72E056228160BB8

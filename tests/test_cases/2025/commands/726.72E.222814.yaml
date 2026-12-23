@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     F350_TP_FR: 89.9
   response: '72E056228140706'
+- expected_values:
+    F350_TP_FR: null
+  response: 72E056228140BB8
