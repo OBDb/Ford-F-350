@@ -4,8 +4,11 @@ test_cases:
     F350_DIST_DTC_CLR: 3961
   response: 7E80562F4310F79
 - expected_values:
-    F350_DIST_DTC_CLR: 4018
-  response: 7E80562F4310FB2
+    F350_DIST_DTC_CLR: 6143
+  response: 7E80562F43117FF
+- expected_values:
+    F350_DIST_DTC_CLR: 6144
+  response: 7E80562F4311800
 - expected_values:
     F350_DIST_DTC_CLR: 30488
   response: |-
