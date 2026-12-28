@@ -9,5 +9,5 @@ test_cases:
     7E80462F40D00
     7E803410D00
 - expected_values:
-    F350_VSS: 131
-  response: 7E80462F40D83
+    F350_VSS: 134
+  response: 7E80462F40D86
