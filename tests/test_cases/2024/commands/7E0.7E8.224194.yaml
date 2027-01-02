@@ -9,8 +9,8 @@ test_cases:
     F350_DTE: 129.7
   response: '7E8056241940511'
 - expected_values:
-    F350_DTE: 409.6
-  response: '7E8056241941000'
+    F350_DTE: 332.8
+  response: 7E8056241940D00
 - expected_values:
     F350_DTE: 435.1
   response: 7E80562419410FF
